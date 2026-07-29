@@ -6,6 +6,8 @@
 *.sdf
 *.VC.db
 *.VC.opendb
+Plugins/VisualStudioTools/
+UpgradeLog.htm
 
 # Скомпилированное
 *.pdb
