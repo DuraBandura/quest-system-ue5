@@ -446,7 +446,7 @@ Source/QuestSystemDemo/                              [демо-проект]
 
 ## 7. Окружение, сборка, верификация, железо
 
-- UE 5.4 (`D:/PO/programms/UE_5.4`); VS 2022 Community. Проект `QuestSystemDemo`, C++, Blank, Desktop. Путь: `C:/Users/Shikhutdinov/Documents/Unreal Projects/QuestSystemDemo` (пробел + Documents — первый подозреваемый при странных ошибках).
+- Проект `QuestSystemDemo`, C++, Blank, Desktop. (Внимание: пробелы и OneDrive в пути к проекту могут вызывать странные ошибки сборки.)
 - **Железо:** i3-8100, 16 GB RAM, GTX 1050 Ti 4 GB, Win10 22H2, D3D12.
 - **Runtime-песочница = Play на ПУСТОЙ карте** (`Content/Maps/NewMap1`).
 - **Сборка — ТОЧЕЧНО:** ПКМ по проекту → **Сборка**. НЕ Build Solution / НЕ Ctrl+Shift+B. КАТЕГОРИЧЕСКИ НЕ «Очистить»/«Пересобрать» (падение по памяти, C3859/C1076). Новые файлы / смена `Build.cs` / новый `UINTERFACE` → сначала ПКМ по `.uproject` → **Generate Visual Studio project files**. При падении PCH — `BuildConfiguration.xml` с `<MaxParallelism>1</MaxParallelism>` + pagefile >=24 ГБ.
