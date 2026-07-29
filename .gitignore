@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Скомпилированное
+*.pdb
+*.exe
+*.dll
+*.lib
+
+# Сгенерированное Unreal Engine (НЕ коммитить)
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+
+# Запечённые данные карт (регенерируются редактором)
+*_BuiltData.uasset
+
+# ОС
+Thumbs.db
+.DS_Store
